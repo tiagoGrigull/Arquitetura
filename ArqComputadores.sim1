@@ -1,0 +1,893 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="Ground" CircId="Ground-360" mainComp="false" Show_id="false" Show_Val="false" Pos="760,-356" rotation="0" hflip="1" vflip="1" label="Ground-360" idLabPos="-16,8" labelrot="0" valLabPos="-16,20" valLabRot="0" />
+
+<item itemtype="Seven Segment" CircId="Seven Segment-361" mainComp="false" Show_id="false" Show_Val="false" Pos="752,-432" rotation="0" hflip="1" vflip="1" label="Seven Segment-361" idLabPos="20,-44" labelrot="0" valLabPos="-16,20" valLabRot="0" Color="Yellow" NumDisplays="1" Vertical_Pins="false" CommonCathode="true" Threshold="2.4 V" MaxCurrent="20 mA" Resistance="1 Ω" />
+
+<item itemtype="ResistorDip" CircId="ResistorDip-363" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="696,-432" rotation="0" hflip="1" vflip="1" label="ResistorDip-363" idLabPos="-24,-40" labelrot="0" valLabPos="4,-26" valLabRot="90" Resistance="100 Ω" Size="8" PullUp="false" PuVolt="5 V" />
+
+<item itemtype="Or Gate" CircId="Or Gate-365" mainComp="false" Show_id="false" Show_Val="false" Pos="-272,-600" rotation="0" hflip="1" vflip="1" label="Or Gate-365" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="12 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-366" mainComp="false" Show_id="false" Show_Val="false" Pos="-104,-180" rotation="0" hflip="1" vflip="1" label="Or Gate-366" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="10 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-367" mainComp="false" Show_id="false" Show_Val="false" Pos="-292,-120" rotation="0" hflip="1" vflip="1" label="Or Gate-367" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="12 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-368" mainComp="false" Show_id="false" Show_Val="false" Pos="-176,-72" rotation="0" hflip="1" vflip="1" label="Or Gate-368" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="11 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-369" mainComp="false" Show_id="false" Show_Val="false" Pos="-208,-284" rotation="0" hflip="1" vflip="1" label="Or Gate-369" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="12 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-370" mainComp="false" Show_id="false" Show_Val="false" Pos="-128,-392" rotation="0" hflip="1" vflip="1" label="Or Gate-370" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="12 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Or Gate" CircId="Or Gate-371" mainComp="false" Show_id="false" Show_Val="false" Pos="-256,-472" rotation="0" hflip="1" vflip="1" label="Or Gate-371" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Num_Inputs="10 _Inputs" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-373" mainComp="false" Show_id="false" Show_Val="false" Pos="-1068,-528" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-373" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-374" mainComp="false" Show_id="false" Show_Val="false" Pos="-1068,-488" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-374" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-375" mainComp="false" Show_id="false" Show_Val="false" Pos="-1068,-448" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-375" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="Buffer" CircId="Buffer-377" mainComp="false" Show_id="false" Show_Val="false" Pos="-968,-528" rotation="0" hflip="1" vflip="1" label="Buffer-377" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-379" mainComp="false" Show_id="false" Show_Val="false" Pos="-968,-408" rotation="0" hflip="1" vflip="1" label="Buffer-379" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-380" mainComp="false" Show_id="false" Show_Val="false" Pos="-968,-448" rotation="0" hflip="1" vflip="1" label="Buffer-380" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Buffer" CircId="Buffer-381" mainComp="false" Show_id="false" Show_Val="false" Pos="-968,-488" rotation="0" hflip="1" vflip="1" label="Buffer-381" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="true" Open_Collector="false" Tristate="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Fixed Voltage" CircId="Fixed Voltage-382" mainComp="false" Show_id="false" Show_Val="false" Pos="-1068,-408" rotation="0" hflip="1" vflip="1" label="Fixed Voltage-382" idLabPos="-64,-24" labelrot="0" valLabPos="-16,8" valLabRot="0" Voltage="5 V" Out="true" />
+
+<item itemtype="And Gate" CircId="And Gate-383" mainComp="false" Show_id="false" Show_Val="false" Pos="-736,-512" rotation="0" hflip="1" vflip="1" label="And Gate-383" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-389" mainComp="false" Show_id="false" Show_Val="false" Pos="-732,-460" rotation="0" hflip="1" vflip="1" label="And Gate-389" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-395" mainComp="false" Show_id="false" Show_Val="false" Pos="-732,-420" rotation="0" hflip="1" vflip="1" label="And Gate-395" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-406" mainComp="false" Show_id="false" Show_Val="false" Pos="-732,-368" rotation="0" hflip="1" vflip="1" label="And Gate-406" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-416" mainComp="false" Show_id="false" Show_Val="false" Pos="-808,-380" rotation="0" hflip="1" vflip="1" label="And Gate-416" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-419" mainComp="false" Show_id="false" Show_Val="false" Pos="-732,-316" rotation="0" hflip="1" vflip="1" label="And Gate-419" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-430" mainComp="false" Show_id="false" Show_Val="false" Pos="-808,-272" rotation="0" hflip="1" vflip="1" label="And Gate-430" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-431" mainComp="false" Show_id="false" Show_Val="false" Pos="-732,-252" rotation="0" hflip="1" vflip="1" label="And Gate-431" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-441" mainComp="false" Show_id="false" Show_Val="false" Pos="-808,-224" rotation="0" hflip="1" vflip="1" label="And Gate-441" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="2" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-444" mainComp="false" Show_id="false" Show_Val="false" Pos="-732,-208" rotation="0" hflip="1" vflip="1" label="And Gate-444" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="3" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-453" mainComp="false" Show_id="false" Show_Val="false" Pos="-808,-176" rotation="0" hflip="1" vflip="1" label="And Gate-453" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-463" mainComp="false" Show_id="false" Show_Val="false" Pos="-808,-112" rotation="0" hflip="1" vflip="1" label="And Gate-463" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-478" mainComp="false" Show_id="false" Show_Val="false" Pos="-804,-64" rotation="0" hflip="1" vflip="1" label="And Gate-478" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-511" mainComp="false" Show_id="false" Show_Val="false" Pos="-656,-44" rotation="0" hflip="1" vflip="1" label="And Gate-511" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-512" mainComp="false" Show_id="false" Show_Val="false" Pos="-656,-8" rotation="0" hflip="1" vflip="1" label="And Gate-512" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-513" mainComp="false" Show_id="false" Show_Val="false" Pos="-656,28" rotation="0" hflip="1" vflip="1" label="And Gate-513" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-514" mainComp="false" Show_id="false" Show_Val="false" Pos="-656,68" rotation="0" hflip="1" vflip="1" label="And Gate-514" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-515" mainComp="false" Show_id="false" Show_Val="false" Pos="-656,104" rotation="0" hflip="1" vflip="1" label="And Gate-515" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="And Gate" CircId="And Gate-516" mainComp="false" Show_id="false" Show_Val="false" Pos="-656,148" rotation="0" hflip="1" vflip="1" label="And Gate-516" idLabPos="-16,-24" labelrot="0" valLabPos="-16,20" valLabRot="0" Input_High_V="2.5 V" Input_Low_V="2.5 V" Input_Imped="1000 MΩ" Num_Inputs="4" Invert_Inputs="false" Out_High_V="5 V" Out_Low_V="0 V" Out_Imped="40 Ω" initHigh="false" Inverted="false" Open_Collector="false" Tpd_ps="10 ns" Tr_ps="3 ns" Tf_ps="4 ns" />
+
+<item itemtype="Node" CircId="Node-384" mainComp="false" Pos="-712,-512" />
+
+<item itemtype="Node" CircId="Node-385" mainComp="false" Pos="-712,-388" />
+
+<item itemtype="Node" CircId="Node-386" mainComp="false" Pos="-712,-348" />
+
+<item itemtype="Node" CircId="Node-387" mainComp="false" Pos="-712,-308" />
+
+<item itemtype="Node" CircId="Node-388" mainComp="false" Pos="-712,-268" />
+
+<item itemtype="Node" CircId="Node-390" mainComp="false" Pos="-1008,-528" />
+
+<item itemtype="Node" CircId="Node-391" mainComp="false" Pos="-860,-488" />
+
+<item itemtype="Node" CircId="Node-392" mainComp="false" Pos="-860,-448" />
+
+<item itemtype="Node" CircId="Node-393" mainComp="false" Pos="-824,-448" />
+
+<item itemtype="Node" CircId="Node-394" mainComp="false" Pos="-404,-380" />
+
+<item itemtype="Node" CircId="Node-396" mainComp="false" Pos="-1008,-488" />
+
+<item itemtype="Node" CircId="Node-397" mainComp="false" Pos="-776,-528" />
+
+<item itemtype="Node" CircId="Node-399" mainComp="false" Pos="-824,-408" />
+
+<item itemtype="Node" CircId="Node-400" mainComp="false" Pos="-416,-420" />
+
+<item itemtype="Node" CircId="Node-401" mainComp="false" Pos="-416,-372" />
+
+<item itemtype="Node" CircId="Node-402" mainComp="false" Pos="-416,-300" />
+
+<item itemtype="Node" CircId="Node-403" mainComp="false" Pos="-416,-260" />
+
+<item itemtype="Node" CircId="Node-404" mainComp="false" Pos="-868,-448" />
+
+<item itemtype="Node" CircId="Node-407" mainComp="false" Pos="-444,-368" />
+
+<item itemtype="Node" CircId="Node-409" mainComp="false" Pos="-444,-364" />
+
+<item itemtype="Node" CircId="Node-410" mainComp="false" Pos="-444,-332" />
+
+<item itemtype="Node" CircId="Node-411" mainComp="false" Pos="-444,-292" />
+
+<item itemtype="Node" CircId="Node-414" mainComp="false" Pos="-892,-448" />
+
+<item itemtype="Node" CircId="Node-415" mainComp="false" Pos="-904,-408" />
+
+<item itemtype="Node" CircId="Node-417" mainComp="false" Pos="-836,-564" />
+
+<item itemtype="Node" CircId="Node-418" mainComp="false" Pos="-848,-432" />
+
+<item itemtype="Node" CircId="Node-420" mainComp="false" Pos="-1028,-448" />
+
+<item itemtype="Node" CircId="Node-421" mainComp="false" Pos="-776,-424" />
+
+<item itemtype="Node" CircId="Node-423" mainComp="false" Pos="-904,-360" />
+
+<item itemtype="Node" CircId="Node-426" mainComp="false" Pos="-484,-316" />
+
+<item itemtype="Node" CircId="Node-427" mainComp="false" Pos="-456,-316" />
+
+<item itemtype="Node" CircId="Node-428" mainComp="false" Pos="-456,-220" />
+
+<item itemtype="Node" CircId="Node-429" mainComp="false" Pos="-788,-516" />
+
+<item itemtype="Node" CircId="Node-432" mainComp="false" Pos="-824,-328" />
+
+<item itemtype="Node" CircId="Node-433" mainComp="false" Pos="-856,-564" />
+
+<item itemtype="Node" CircId="Node-434" mainComp="false" Pos="-872,-488" />
+
+<item itemtype="Node" CircId="Node-435" mainComp="false" Pos="-920,-408" />
+
+<item itemtype="Node" CircId="Node-437" mainComp="false" Pos="-696,-284" />
+
+<item itemtype="Node" CircId="Node-438" mainComp="false" Pos="-696,-276" />
+
+<item itemtype="Node" CircId="Node-439" mainComp="false" Pos="-696,-252" />
+
+<item itemtype="Node" CircId="Node-440" mainComp="false" Pos="-696,-216" />
+
+<item itemtype="Node" CircId="Node-442" mainComp="false" Pos="-1008,-432" />
+
+<item itemtype="Node" CircId="Node-443" mainComp="false" Pos="-1028,-328" />
+
+<item itemtype="Node" CircId="Node-445" mainComp="false" Pos="-920,-244" />
+
+<item itemtype="Node" CircId="Node-446" mainComp="false" Pos="-776,-320" />
+
+<item itemtype="Node" CircId="Node-447" mainComp="false" Pos="-660,-252" />
+
+<item itemtype="Node" CircId="Node-448" mainComp="false" Pos="-660,-276" />
+
+<item itemtype="Node" CircId="Node-449" mainComp="false" Pos="-660,-240" />
+
+<item itemtype="Node" CircId="Node-450" mainComp="false" Pos="-660,-208" />
+
+<item itemtype="Node" CircId="Node-451" mainComp="false" Pos="-668,-208" />
+
+<item itemtype="Node" CircId="Node-454" mainComp="false" Pos="-880,-564" />
+
+<item itemtype="Node" CircId="Node-455" mainComp="false" Pos="-932,-228" />
+
+<item itemtype="Node" CircId="Node-456" mainComp="false" Pos="-956,-220" />
+
+<item itemtype="Node" CircId="Node-457" mainComp="false" Pos="-912,-408" />
+
+<item itemtype="Node" CircId="Node-461" mainComp="false" Pos="-624,-356" />
+
+<item itemtype="Node" CircId="Node-462" mainComp="false" Pos="-624,-304" />
+
+<item itemtype="Node" CircId="Node-464" mainComp="false" Pos="-400,-208" />
+
+<item itemtype="Node" CircId="Node-465" mainComp="false" Pos="-392,-208" />
+
+<item itemtype="Node" CircId="Node-466" mainComp="false" Pos="-392,-272" />
+
+<item itemtype="Node" CircId="Node-467" mainComp="false" Pos="-392,-292" />
+
+<item itemtype="Node" CircId="Node-468" mainComp="false" Pos="-392,-364" />
+
+<item itemtype="Node" CircId="Node-469" mainComp="false" Pos="-1040,-408" />
+
+<item itemtype="Node" CircId="Node-474" mainComp="false" Pos="-944,-448" />
+
+<item itemtype="Node" CircId="Node-475" mainComp="false" Pos="-932,-488" />
+
+<item itemtype="Node" CircId="Node-476" mainComp="false" Pos="-904,-528" />
+
+<item itemtype="Node" CircId="Node-477" mainComp="false" Pos="-400,-148" />
+
+<item itemtype="Node" CircId="Node-479" mainComp="false" Pos="-1040,-100" />
+
+<item itemtype="Node" CircId="Node-480" mainComp="false" Pos="-996,-564" />
+
+<item itemtype="Node" CircId="Node-482" mainComp="false" Pos="-932,-116" />
+
+<item itemtype="Node" CircId="Node-484" mainComp="false" Pos="-524,-356" />
+
+<item itemtype="Node" CircId="Node-485" mainComp="false" Pos="-524,-296" />
+
+<item itemtype="Node" CircId="Node-486" mainComp="false" Pos="-524,-204" />
+
+<item itemtype="Node" CircId="Node-487" mainComp="false" Pos="-524,-148" />
+
+<item itemtype="Node" CircId="Node-489" mainComp="false" Pos="-944,-108" />
+
+<item itemtype="Node" CircId="Node-490" mainComp="false" Pos="-524,-260" />
+
+<item itemtype="Node" CircId="Node-552" mainComp="false" Pos="-1040,-76" />
+
+<item itemtype="Node" CircId="Node-553" mainComp="false" Pos="-772,-32" />
+
+<item itemtype="Node" CircId="Node-554" mainComp="false" Pos="-772,-12" />
+
+<item itemtype="Node" CircId="Node-555" mainComp="false" Pos="-772,24" />
+
+<item itemtype="Node" CircId="Node-556" mainComp="false" Pos="-772,64" />
+
+<item itemtype="Node" CircId="Node-557" mainComp="false" Pos="-772,100" />
+
+<item itemtype="Node" CircId="Node-560" mainComp="false" Pos="-1020,-488" />
+
+<item itemtype="Node" CircId="Node-562" mainComp="false" Pos="-904,-124" />
+
+<item itemtype="Node" CircId="Node-563" mainComp="false" Pos="-944,-60" />
+
+<item itemtype="Node" CircId="Node-564" mainComp="false" Pos="-880,-188" />
+
+<item itemtype="Node" CircId="Node-566" mainComp="false" Pos="-1008,-228" />
+
+<item itemtype="Node" CircId="Node-567" mainComp="false" Pos="-892,-368" />
+
+<item itemtype="Node" CircId="Node-568" mainComp="false" Pos="-1028,-220" />
+
+<item itemtype="Node" CircId="Node-569" mainComp="false" Pos="-932,-60" />
+
+<item itemtype="Node" CircId="Node-570" mainComp="false" Pos="-904,-40" />
+
+<item itemtype="Node" CircId="Node-571" mainComp="false" Pos="-1028,24" />
+
+<item itemtype="Node" CircId="Node-572" mainComp="false" Pos="-936,-564" />
+
+<item itemtype="Node" CircId="Node-574" mainComp="false" Pos="-872,-252" />
+
+<item itemtype="Node" CircId="Node-575" mainComp="false" Pos="-1028,64" />
+
+<item itemtype="Node" CircId="Node-576" mainComp="false" Pos="-1020,-48" />
+
+<item itemtype="Node" CircId="Node-578" mainComp="false" Pos="-928,-528" />
+
+<item itemtype="Node" CircId="Node-579" mainComp="false" Pos="-1028,100" />
+
+<item itemtype="Node" CircId="Node-580" mainComp="false" Pos="-1020,108" />
+
+<item itemtype="Node" CircId="Node-581" mainComp="false" Pos="-996,-68" />
+
+<item itemtype="Node" CircId="Node-595" mainComp="false" Pos="-256,-44" />
+
+<item itemtype="Node" CircId="Node-596" mainComp="false" Pos="-388,-8" />
+
+<item itemtype="Node" CircId="Node-597" mainComp="false" Pos="-420,28" />
+
+<item itemtype="Node" CircId="Node-600" mainComp="false" Pos="-384,-44" />
+
+<item itemtype="Node" CircId="Node-601" mainComp="false" Pos="-424,-8" />
+
+<item itemtype="Node" CircId="Node-602" mainComp="false" Pos="-452,68" />
+
+<item itemtype="Node" CircId="Node-603" mainComp="false" Pos="-464,104" />
+
+<item itemtype="Node" CircId="Node-604" mainComp="false" Pos="-488,148" />
+
+<item itemtype="Node" CircId="Node-605" mainComp="false" Pos="-548,-44" />
+
+<item itemtype="Node" CircId="Node-607" mainComp="false" Pos="-364,104" />
+
+<item itemtype="Node" CircId="Node-608" mainComp="false" Pos="-316,148" />
+
+<item itemtype="Node" CircId="Node-612" mainComp="false" Pos="-340,-44" />
+
+<item itemtype="Node" CircId="Node-613" mainComp="false" Pos="-404,-8" />
+
+<item itemtype="Node" CircId="Node-614" mainComp="false" Pos="-396,68" />
+
+<item itemtype="Node" CircId="Node-590" mainComp="false" Pos="48,-216" />
+
+<item itemtype="Node" CircId="Node-617" mainComp="false" Pos="-508,28" />
+
+<item itemtype="Node" CircId="Node-618" mainComp="false" Pos="-540,68" />
+
+<item itemtype="Node" CircId="Node-619" mainComp="false" Pos="-524,104" />
+
+<item itemtype="Node" CircId="Node-598" mainComp="false" Pos="-160,104" />
+
+<item itemtype="Node" CircId="Node-606" mainComp="false" Pos="-212,28" />
+
+<item itemtype="Node" CircId="Node-610" mainComp="false" Pos="-336,68" />
+
+<item itemtype="Node" CircId="Node-623" mainComp="false" Pos="-568,-44" />
+
+<item itemtype="Node" CircId="Node-624" mainComp="false" Pos="-532,148" />
+
+<item itemtype="Connector" uid="Connector-756" startpinid="ResistorDip-363-resistor2-ePin5" endpinid="Seven Segment-361-pin_c" pointList="712,-440,728,-440" />
+
+<item itemtype="Connector" uid="Connector-757" startpinid="ResistorDip-363-resistor1-ePin3" endpinid="Seven Segment-361-pin_b" pointList="712,-448,728,-448" />
+
+<item itemtype="Connector" uid="Connector-758" startpinid="ResistorDip-363-resistor6-ePin13" endpinid="Seven Segment-361-pin_g" pointList="712,-408,728,-408" />
+
+<item itemtype="Connector" uid="Connector-759" startpinid="ResistorDip-363-resistor0-ePin1" endpinid="Seven Segment-361-pin_a" pointList="712,-456,728,-456" />
+
+<item itemtype="Connector" uid="Connector-760" startpinid="ResistorDip-363-resistor4-ePin9" endpinid="Seven Segment-361-pin_e" pointList="712,-424,728,-424" />
+
+<item itemtype="Connector" uid="Connector-761" startpinid="Seven Segment-361-pin_commona" endpinid="Ground-360-Gnd" pointList="760,-400,760,-372" />
+
+<item itemtype="Connector" uid="Connector-763" startpinid="ResistorDip-363-resistor5-ePin11" endpinid="Seven Segment-361-pin_f" pointList="712,-416,728,-416" />
+
+<item itemtype="Connector" uid="Connector-767" startpinid="ResistorDip-363-resistor3-ePin7" endpinid="Seven Segment-361-pin_d" pointList="712,-432,728,-432" />
+
+<item itemtype="Connector" uid="Connector-796" startpinid="And Gate-383-out" endpinid="Node-384-0" pointList="-720,-512,-712,-512" />
+
+<item itemtype="Connector" uid="Connector-799" startpinid="Node-384-1" endpinid="Node-385-0" pointList="-712,-512,-712,-388" />
+
+<item itemtype="Connector" uid="Connector-802" startpinid="Node-385-1" endpinid="Node-386-0" pointList="-712,-388,-712,-348" />
+
+<item itemtype="Connector" uid="Connector-803" startpinid="Node-386-2" endpinid="Or Gate-370-in0" pointList="-712,-348,-144,-348,-144,-436" />
+
+<item itemtype="Connector" uid="Connector-805" startpinid="Node-386-1" endpinid="Node-387-0" pointList="-712,-348,-712,-308" />
+
+<item itemtype="Connector" uid="Connector-807" startpinid="Node-388-1" endpinid="Or Gate-368-in0" pointList="-712,-268,-192,-268,-192,-112" />
+
+<item itemtype="Connector" uid="Connector-808" startpinid="Node-387-1" endpinid="Node-388-0" pointList="-712,-308,-712,-268" />
+
+<item itemtype="Connector" uid="Connector-809" startpinid="Node-388-2" endpinid="Or Gate-366-in0" pointList="-712,-268,-120,-268,-120,-216" />
+
+<item itemtype="Connector" uid="Connector-811" startpinid="Fixed Voltage-373-outnod" endpinid="Node-390-0" pointList="-1052,-528,-1008,-528" />
+
+<item itemtype="Connector" uid="Connector-812" startpinid="Node-390-2" endpinid="Buffer-377-in0" pointList="-1008,-528,-984,-528" />
+
+<item itemtype="Connector" uid="Connector-813" startpinid="Node-391-1" endpinid="And Gate-389-in1" pointList="-860,-488,-860,-464,-748,-464" />
+
+<item itemtype="Connector" uid="Connector-816" startpinid="Node-392-1" endpinid="And Gate-389-in2" pointList="-860,-448,-860,-456,-748,-456" />
+
+<item itemtype="Connector" uid="Connector-819" startpinid="Node-393-1" endpinid="And Gate-389-in3" pointList="-824,-448,-748,-448" />
+
+<item itemtype="Connector" uid="Connector-821" startpinid="Node-393-2" endpinid="And Gate-383-in3" pointList="-824,-448,-824,-500,-752,-500" />
+
+<item itemtype="Connector" uid="Connector-823" startpinid="Node-394-1" endpinid="Or Gate-370-in1" pointList="-404,-380,-144,-380,-144,-428" />
+
+<item itemtype="Connector" uid="Connector-825" startpinid="Node-394-2" endpinid="Or Gate-371-in1" pointList="-404,-380,-272,-380,-272,-500" />
+
+<item itemtype="Connector" uid="Connector-828" startpinid="Node-396-2" endpinid="Buffer-381-in0" pointList="-1008,-488,-984,-488" />
+
+<item itemtype="Connector" uid="Connector-831" startpinid="Node-397-2" endpinid="And Gate-383-in0" pointList="-776,-528,-752,-528,-752,-524" />
+
+<item itemtype="Connector" uid="Connector-835" startpinid="And Gate-395-in3" endpinid="Node-399-1" pointList="-748,-408,-824,-408" />
+
+<item itemtype="Connector" uid="Connector-837" startpinid="Node-399-2" endpinid="Node-393-0" pointList="-824,-408,-824,-448" />
+
+<item itemtype="Connector" uid="Connector-841" startpinid="Or Gate-365-in1" endpinid="Node-400-0" pointList="-288,-636,-416,-636,-416,-420" />
+
+<item itemtype="Connector" uid="Connector-842" startpinid="Node-400-2" endpinid="And Gate-395-out" pointList="-416,-420,-716,-420" />
+
+<item itemtype="Connector" uid="Connector-844" startpinid="Or Gate-371-in2" endpinid="Node-401-0" pointList="-272,-492,-416,-492,-416,-372" />
+
+<item itemtype="Connector" uid="Connector-845" startpinid="Node-401-2" endpinid="Node-400-1" pointList="-416,-372,-416,-420" />
+
+<item itemtype="Connector" uid="Connector-847" startpinid="Or Gate-369-in1" endpinid="Node-402-0" pointList="-224,-320,-416,-320,-416,-300" />
+
+<item itemtype="Connector" uid="Connector-848" startpinid="Node-402-2" endpinid="Node-401-1" pointList="-416,-300,-416,-372" />
+
+<item itemtype="Connector" uid="Connector-849" startpinid="Or Gate-367-in0" endpinid="Node-403-1" pointList="-308,-164,-416,-164,-416,-260" />
+
+<item itemtype="Connector" uid="Connector-850" startpinid="Or Gate-366-in1" endpinid="Node-403-0" pointList="-120,-208,-416,-208,-416,-260" />
+
+<item itemtype="Connector" uid="Connector-851" startpinid="Node-403-2" endpinid="Node-402-1" pointList="-416,-260,-416,-300" />
+
+<item itemtype="Connector" uid="Connector-853" startpinid="And Gate-395-in2" endpinid="Node-404-1" pointList="-748,-416,-868,-416,-868,-448" />
+
+<item itemtype="Connector" uid="Connector-855" startpinid="Node-404-2" endpinid="Node-392-0" pointList="-868,-448,-860,-448" />
+
+<item itemtype="Connector" uid="Connector-860" startpinid="Node-407-2" endpinid="Or Gate-365-in2" pointList="-444,-368,-444,-628,-288,-628" />
+
+<item itemtype="Connector" uid="Connector-806" startpinid="Node-387-2" endpinid="Or Gate-369-in0" pointList="-712,-308,-224,-308,-224,-328" />
+
+<item itemtype="Connector" uid="Connector-866" startpinid="Or Gate-371-in3" endpinid="Node-409-0" pointList="-272,-484,-444,-484,-444,-364" />
+
+<item itemtype="Connector" uid="Connector-867" startpinid="Node-409-2" endpinid="Node-407-1" pointList="-444,-364,-444,-368" />
+
+<item itemtype="Connector" uid="Connector-869" startpinid="Or Gate-370-in2" endpinid="Node-410-0" pointList="-144,-420,-444,-420,-444,-332" />
+
+<item itemtype="Connector" uid="Connector-870" startpinid="Node-410-2" endpinid="Node-409-1" pointList="-444,-332,-444,-364" />
+
+<item itemtype="Connector" uid="Connector-871" startpinid="Or Gate-367-in1" endpinid="Node-411-1" pointList="-308,-156,-308,-292,-444,-292" />
+
+<item itemtype="Connector" uid="Connector-872" startpinid="Or Gate-369-in2" endpinid="Node-411-0" pointList="-224,-312,-444,-312,-444,-292" />
+
+<item itemtype="Connector" uid="Connector-873" startpinid="Node-411-2" endpinid="Node-410-1" pointList="-444,-292,-444,-332" />
+
+<item itemtype="Connector" uid="Connector-883" startpinid="Node-414-2" endpinid="Node-404-0" pointList="-892,-448,-868,-448" />
+
+<item itemtype="Connector" uid="Connector-886" startpinid="Node-415-2" endpinid="Node-399-0" pointList="-904,-408,-824,-408" />
+
+<item itemtype="Connector" uid="Connector-889" startpinid="And Gate-416-out" endpinid="And Gate-406-in0" pointList="-792,-380,-748,-380,-748,-376" />
+
+<item itemtype="Connector" uid="Connector-890" startpinid="And Gate-416-in0" endpinid="Node-417-1" pointList="-824,-384,-836,-384,-836,-564" />
+
+<item itemtype="Connector" uid="Connector-892" startpinid="Node-417-2" endpinid="And Gate-389-in0" pointList="-836,-564,-764,-564,-764,-472,-748,-472" />
+
+<item itemtype="Connector" uid="Connector-893" startpinid="And Gate-416-in1" endpinid="Node-418-1" pointList="-824,-376,-848,-376,-848,-432" />
+
+<item itemtype="Connector" uid="Connector-895" startpinid="Node-418-2" endpinid="And Gate-395-in0" pointList="-848,-432,-748,-432" />
+
+<item itemtype="Connector" uid="Connector-897" startpinid="Fixed Voltage-375-outnod" endpinid="Node-420-0" pointList="-1052,-448,-1028,-448" />
+
+<item itemtype="Connector" uid="Connector-898" startpinid="Node-420-2" endpinid="Buffer-380-in0" pointList="-1028,-448,-984,-448" />
+
+<item itemtype="Connector" uid="Connector-900" startpinid="And Gate-395-in1" endpinid="Node-421-0" pointList="-748,-424,-776,-424" />
+
+<item itemtype="Connector" uid="Connector-901" startpinid="Node-421-2" endpinid="Node-397-1" pointList="-776,-424,-776,-528" />
+
+<item itemtype="Connector" uid="Connector-905" startpinid="And Gate-419-in3" endpinid="Node-423-1" pointList="-748,-304,-904,-304,-904,-360" />
+
+<item itemtype="Connector" uid="Connector-906" startpinid="And Gate-406-in2" endpinid="Node-423-0" pointList="-748,-360,-904,-360" />
+
+<item itemtype="Connector" uid="Connector-907" startpinid="Node-423-2" endpinid="Node-415-1" pointList="-904,-360,-904,-408" />
+
+<item itemtype="Connector" uid="Connector-800" startpinid="Node-385-2" endpinid="Or Gate-371-in0" pointList="-712,-388,-272,-388,-272,-508" />
+
+<item itemtype="Connector" uid="Connector-914" startpinid="And Gate-389-out" endpinid="Node-394-0" pointList="-716,-460,-404,-460,-404,-380" />
+
+<item itemtype="Connector" uid="Connector-916" startpinid="Or Gate-370-in3" endpinid="Node-426-1" pointList="-144,-412,-484,-412,-484,-316" />
+
+<item itemtype="Connector" uid="Connector-917" startpinid="And Gate-419-out" endpinid="Node-426-0" pointList="-716,-316,-484,-316" />
+
+<item itemtype="Connector" uid="Connector-920" startpinid="Node-426-2" endpinid="Node-427-0" pointList="-484,-316,-456,-316" />
+
+<item itemtype="Connector" uid="Connector-922" startpinid="Or Gate-367-in2" endpinid="Node-428-1" pointList="-308,-148,-456,-148,-456,-220" />
+
+<item itemtype="Connector" uid="Connector-924" startpinid="Node-428-2" endpinid="Node-427-1" pointList="-456,-220,-456,-316" />
+
+<item itemtype="Connector" uid="Connector-925" startpinid="Node-392-2" endpinid="And Gate-383-in2" pointList="-860,-448,-840,-448,-840,-508,-752,-508" />
+
+<item itemtype="Connector" uid="Connector-926" startpinid="And Gate-419-in2" endpinid="Node-429-1" pointList="-748,-312,-788,-312,-788,-516" />
+
+<item itemtype="Connector" uid="Connector-927" startpinid="Node-391-2" endpinid="Node-429-0" pointList="-860,-488,-848,-488,-848,-516,-788,-516" />
+
+<item itemtype="Connector" uid="Connector-928" startpinid="Node-429-2" endpinid="And Gate-383-in1" pointList="-788,-516,-752,-516" />
+
+<item itemtype="Connector" uid="Connector-929" startpinid="And Gate-430-out" endpinid="And Gate-431-in0" pointList="-792,-272,-748,-272,-748,-260" />
+
+<item itemtype="Connector" uid="Connector-930" startpinid="And Gate-430-in0" endpinid="Node-432-1" pointList="-824,-276,-824,-328" />
+
+<item itemtype="Connector" uid="Connector-932" startpinid="Node-432-2" endpinid="And Gate-419-in0" pointList="-824,-328,-748,-328" />
+
+<item itemtype="Connector" uid="Connector-933" startpinid="And Gate-430-in1" endpinid="Node-433-1" pointList="-824,-268,-856,-268,-856,-564" />
+
+<item itemtype="Connector" uid="Connector-935" startpinid="Node-433-2" endpinid="Node-417-0" pointList="-856,-564,-836,-564" />
+
+<item itemtype="Connector" uid="Connector-938" startpinid="Node-434-2" endpinid="Node-391-0" pointList="-872,-488,-860,-488" />
+
+<item itemtype="Connector" uid="Connector-948" startpinid="Or Gate-370-in4" endpinid="Node-437-1" pointList="-144,-404,-696,-404,-696,-284" />
+
+<item itemtype="Connector" uid="Connector-949" startpinid="Or Gate-365-in3" endpinid="Node-437-0" pointList="-288,-620,-696,-620,-696,-284" />
+
+<item itemtype="Connector" uid="Connector-951" startpinid="Or Gate-369-in3" endpinid="Node-438-1" pointList="-224,-304,-696,-304,-696,-276" />
+
+<item itemtype="Connector" uid="Connector-952" startpinid="Node-437-2" endpinid="Node-438-0" pointList="-696,-284,-696,-276" />
+
+<item itemtype="Connector" uid="Connector-955" startpinid="Node-438-2" endpinid="Node-439-0" pointList="-696,-276,-696,-252" />
+
+<item itemtype="Connector" uid="Connector-956" startpinid="Node-439-2" endpinid="And Gate-431-out" pointList="-696,-252,-716,-252" />
+
+<item itemtype="Connector" uid="Connector-957" startpinid="Or Gate-367-in3" endpinid="Node-440-1" pointList="-308,-140,-696,-140,-696,-216" />
+
+<item itemtype="Connector" uid="Connector-958" startpinid="Or Gate-368-in2" endpinid="Node-440-0" pointList="-192,-96,-696,-96,-696,-216" />
+
+<item itemtype="Connector" uid="Connector-959" startpinid="Node-440-2" endpinid="Node-439-1" pointList="-696,-216,-696,-252" />
+
+<item itemtype="Connector" uid="Connector-961" startpinid="Node-396-1" endpinid="Node-442-0" pointList="-1008,-488,-1008,-432" />
+
+<item itemtype="Connector" uid="Connector-962" startpinid="Node-442-2" endpinid="Node-418-0" pointList="-1008,-432,-848,-432" />
+
+<item itemtype="Connector" uid="Connector-964" startpinid="Node-420-1" endpinid="Node-443-0" pointList="-1028,-448,-1028,-328" />
+
+<item itemtype="Connector" uid="Connector-965" startpinid="Node-443-2" endpinid="Node-432-0" pointList="-1028,-328,-824,-328" />
+
+<item itemtype="Connector" uid="Connector-966" startpinid="And Gate-441-out" endpinid="And Gate-444-in0" pointList="-792,-224,-748,-224,-748,-216" />
+
+<item itemtype="Connector" uid="Connector-968" startpinid="And Gate-431-in2" endpinid="Node-445-0" pointList="-748,-244,-920,-244" />
+
+<item itemtype="Connector" uid="Connector-969" startpinid="Node-445-2" endpinid="Node-435-1" pointList="-920,-244,-920,-408" />
+
+<item itemtype="Connector" uid="Connector-970" startpinid="And Gate-444-in2" endpinid="Node-446-1" pointList="-748,-200,-776,-200,-776,-320" />
+
+<item itemtype="Connector" uid="Connector-971" startpinid="And Gate-419-in1" endpinid="Node-446-0" pointList="-748,-320,-776,-320" />
+
+<item itemtype="Connector" uid="Connector-972" startpinid="Node-446-2" endpinid="Node-421-1" pointList="-776,-320,-776,-424" />
+
+<item itemtype="Connector" uid="Connector-974" startpinid="Or Gate-370-in5" endpinid="Node-447-1" pointList="-144,-396,-660,-396,-660,-252" />
+
+<item itemtype="Connector" uid="Connector-977" startpinid="Or Gate-369-in4" endpinid="Node-448-1" pointList="-224,-296,-660,-296,-660,-276" />
+
+<item itemtype="Connector" uid="Connector-978" startpinid="Or Gate-365-in4" endpinid="Node-448-0" pointList="-288,-612,-660,-612,-660,-276" />
+
+<item itemtype="Connector" uid="Connector-979" startpinid="Node-448-2" endpinid="Node-447-0" pointList="-660,-276,-660,-252" />
+
+<item itemtype="Connector" uid="Connector-980" startpinid="Or Gate-366-in2" endpinid="Node-449-1" pointList="-120,-200,-660,-200,-660,-240" />
+
+<item itemtype="Connector" uid="Connector-981" startpinid="Node-447-2" endpinid="Node-449-0" pointList="-660,-252,-660,-240" />
+
+<item itemtype="Connector" uid="Connector-983" startpinid="Or Gate-368-in3" endpinid="Node-450-1" pointList="-192,-88,-660,-88,-660,-208" />
+
+<item itemtype="Connector" uid="Connector-986" startpinid="Or Gate-367-in4" endpinid="Node-451-1" pointList="-308,-132,-668,-132,-668,-208" />
+
+<item itemtype="Connector" uid="Connector-987" startpinid="Node-450-2" endpinid="Node-451-0" pointList="-660,-208,-668,-208" />
+
+<item itemtype="Connector" uid="Connector-988" startpinid="Node-451-2" endpinid="And Gate-444-out" pointList="-668,-208,-716,-208" />
+
+<item itemtype="Connector" uid="Connector-991" startpinid="Node-454-2" endpinid="Node-433-0" pointList="-880,-564,-856,-564" />
+
+<item itemtype="Connector" uid="Connector-992" startpinid="And Gate-453-in1" endpinid="Node-455-1" pointList="-824,-180,-932,-180,-932,-228" />
+
+<item itemtype="Connector" uid="Connector-993" startpinid="And Gate-441-in0" endpinid="Node-455-0" pointList="-824,-228,-932,-228" />
+
+<item itemtype="Connector" uid="Connector-995" startpinid="And Gate-453-in2" endpinid="Node-456-1" pointList="-824,-172,-956,-172,-956,-220" />
+
+<item itemtype="Connector" uid="Connector-997" startpinid="Node-456-2" endpinid="And Gate-441-in1" pointList="-956,-220,-824,-220" />
+
+<item itemtype="Connector" uid="Connector-998" startpinid="And Gate-453-in3" endpinid="Node-457-1" pointList="-824,-164,-912,-164,-912,-408" />
+
+<item itemtype="Connector" uid="Connector-999" startpinid="Node-435-2" endpinid="Node-457-0" pointList="-920,-408,-912,-408" />
+
+<item itemtype="Connector" uid="Connector-1000" startpinid="Node-457-2" endpinid="Node-415-0" pointList="-912,-408,-904,-408" />
+
+<item itemtype="Connector" uid="Connector-1004" startpinid="Node-384-2" endpinid="Or Gate-365-in0" pointList="-712,-512,-288,-512,-288,-644" />
+
+<item itemtype="Connector" uid="Connector-859" startpinid="And Gate-406-out" endpinid="Node-407-0" pointList="-716,-368,-444,-368" />
+
+<item itemtype="Connector" uid="Connector-921" startpinid="Node-427-2" endpinid="Or Gate-371-in4" pointList="-456,-316,-272,-316,-272,-476" />
+
+<item itemtype="Connector" uid="Connector-1013" startpinid="Or Gate-371-in5" endpinid="Node-461-1" pointList="-272,-468,-624,-468,-624,-356" />
+
+<item itemtype="Connector" uid="Connector-1014" startpinid="Or Gate-365-in5" endpinid="Node-461-0" pointList="-288,-604,-624,-604,-624,-356" />
+
+<item itemtype="Connector" uid="Connector-1016" startpinid="Or Gate-370-in6" endpinid="Node-462-1" pointList="-144,-388,-624,-388,-624,-304" />
+
+<item itemtype="Connector" uid="Connector-1017" startpinid="Node-461-2" endpinid="Node-462-0" pointList="-624,-356,-624,-304" />
+
+<item itemtype="Connector" uid="Connector-1018" startpinid="Node-462-2" endpinid="And Gate-453-out" pointList="-624,-304,-624,-148,-716,-148,-716,-176,-792,-176" />
+
+<item itemtype="Connector" uid="Connector-1020" startpinid="Or Gate-366-in3" endpinid="Node-464-1" pointList="-120,-192,-400,-192,-400,-208" />
+
+<item itemtype="Connector" uid="Connector-1024" startpinid="Node-464-2" endpinid="Node-465-0" pointList="-400,-208,-392,-208" />
+
+<item itemtype="Connector" uid="Connector-1025" startpinid="Node-465-2" endpinid="Or Gate-368-in4" pointList="-392,-208,-192,-208,-192,-80" />
+
+<item itemtype="Connector" uid="Connector-1027" startpinid="Or Gate-369-in5" endpinid="Node-466-0" pointList="-224,-288,-392,-288,-392,-272" />
+
+<item itemtype="Connector" uid="Connector-1028" startpinid="Node-466-2" endpinid="Node-465-1" pointList="-392,-272,-392,-208" />
+
+<item itemtype="Connector" uid="Connector-1030" startpinid="Or Gate-370-in7" endpinid="Node-467-0" pointList="-144,-380,-392,-380,-392,-292" />
+
+<item itemtype="Connector" uid="Connector-1031" startpinid="Node-467-2" endpinid="Node-466-1" pointList="-392,-292,-392,-272" />
+
+<item itemtype="Connector" uid="Connector-1032" startpinid="Or Gate-365-in6" endpinid="Node-468-1" pointList="-288,-596,-392,-596,-392,-364" />
+
+<item itemtype="Connector" uid="Connector-1033" startpinid="Or Gate-371-in6" endpinid="Node-468-0" pointList="-272,-460,-392,-460,-392,-364" />
+
+<item itemtype="Connector" uid="Connector-1034" startpinid="Node-468-2" endpinid="Node-467-1" pointList="-392,-364,-392,-292" />
+
+<item itemtype="Connector" uid="Connector-1036" startpinid="Fixed Voltage-382-outnod" endpinid="Node-469-0" pointList="-1052,-408,-1040,-408" />
+
+<item itemtype="Connector" uid="Connector-1037" startpinid="Node-469-2" endpinid="Buffer-379-in0" pointList="-1040,-408,-984,-408" />
+
+<item itemtype="Connector" uid="Connector-940" startpinid="Buffer-379-out" endpinid="Node-435-0" pointList="-952,-408,-920,-408" />
+
+<item itemtype="Connector" uid="Connector-1053" startpinid="Buffer-380-out" endpinid="Node-474-0" pointList="-952,-448,-944,-448" />
+
+<item itemtype="Connector" uid="Connector-1054" startpinid="Node-474-2" endpinid="Node-414-0" pointList="-944,-448,-892,-448" />
+
+<item itemtype="Connector" uid="Connector-1056" startpinid="Buffer-381-out" endpinid="Node-475-0" pointList="-952,-488,-932,-488" />
+
+<item itemtype="Connector" uid="Connector-1057" startpinid="Node-475-2" endpinid="Node-434-0" pointList="-932,-488,-872,-488" />
+
+<item itemtype="Connector" uid="Connector-1060" startpinid="Node-476-2" endpinid="Node-397-0" pointList="-904,-528,-776,-528" />
+
+<item itemtype="Connector" uid="Connector-1061" startpinid="Or Gate-367-in5" endpinid="Node-477-1" pointList="-308,-124,-400,-124,-400,-148" />
+
+<item itemtype="Connector" uid="Connector-1062" startpinid="And Gate-463-out" endpinid="Node-477-0" pointList="-792,-112,-400,-112,-400,-148" />
+
+<item itemtype="Connector" uid="Connector-1063" startpinid="Node-477-2" endpinid="Node-464-0" pointList="-400,-148,-400,-208" />
+
+<item itemtype="Connector" uid="Connector-1088" startpinid="And Gate-463-in3" endpinid="Node-479-0" pointList="-824,-100,-1040,-100" />
+
+<item itemtype="Connector" uid="Connector-1089" startpinid="Node-479-2" endpinid="Node-469-1" pointList="-1040,-100,-1040,-408" />
+
+<item itemtype="Connector" uid="Connector-1091" startpinid="Node-390-1" endpinid="Node-480-0" pointList="-1008,-528,-1008,-564,-996,-564" />
+
+<item itemtype="Connector" uid="Connector-1098" startpinid="And Gate-463-in1" endpinid="Node-482-0" pointList="-824,-116,-932,-116" />
+
+<item itemtype="Connector" uid="Connector-1099" startpinid="Node-482-2" endpinid="Node-475-1" pointList="-932,-116,-932,-488" />
+
+<item itemtype="Connector" uid="Connector-1105" startpinid="Or Gate-371-in7" endpinid="Node-484-1" pointList="-272,-452,-524,-452,-524,-356" />
+
+<item itemtype="Connector" uid="Connector-1107" startpinid="Node-484-2" endpinid="Or Gate-365-in7" pointList="-524,-356,-288,-356,-288,-588" />
+
+<item itemtype="Connector" uid="Connector-1108" startpinid="Or Gate-370-in8" endpinid="Node-485-1" pointList="-144,-372,-524,-372,-524,-296" />
+
+<item itemtype="Connector" uid="Connector-1110" startpinid="Node-485-2" endpinid="Node-484-0" pointList="-524,-296,-524,-356" />
+
+<item itemtype="Connector" uid="Connector-1111" startpinid="Or Gate-368-in5" endpinid="Node-486-1" pointList="-192,-72,-524,-72,-524,-204" />
+
+<item itemtype="Connector" uid="Connector-1114" startpinid="Or Gate-367-in6" endpinid="Node-487-1" pointList="-308,-116,-524,-116,-524,-148" />
+
+<item itemtype="Connector" uid="Connector-1115" startpinid="And Gate-478-out" endpinid="Node-487-0" pointList="-788,-64,-524,-64,-524,-148" />
+
+<item itemtype="Connector" uid="Connector-1116" startpinid="Node-487-2" endpinid="Node-486-0" pointList="-524,-148,-524,-204" />
+
+<item itemtype="Connector" uid="Connector-1121" startpinid="And Gate-444-in1" endpinid="Node-445-1" pointList="-748,-208,-920,-208,-920,-244" />
+
+<item itemtype="Connector" uid="Connector-1123" startpinid="And Gate-463-in2" endpinid="Node-489-0" pointList="-824,-108,-944,-108" />
+
+<item itemtype="Connector" uid="Connector-1124" startpinid="Node-489-2" endpinid="Node-474-1" pointList="-944,-108,-944,-448" />
+
+<item itemtype="Connector" uid="Connector-1125" startpinid="Or Gate-369-in6" endpinid="Node-490-1" pointList="-224,-280,-524,-280,-524,-260" />
+
+<item itemtype="Connector" uid="Connector-1126" startpinid="Node-486-2" endpinid="Node-490-0" pointList="-524,-204,-524,-260" />
+
+<item itemtype="Connector" uid="Connector-1127" startpinid="Node-490-2" endpinid="Node-485-0" pointList="-524,-260,-524,-296" />
+
+<item itemtype="Connector" uid="Connector-1135" startpinid="Node-449-2" endpinid="Node-450-0" pointList="-660,-240,-660,-120,-512,-120,-512,-208,-660,-208" />
+
+<item itemtype="Connector" uid="Connector-1288" startpinid="And Gate-478-in0" endpinid="Node-552-0" pointList="-820,-76,-1040,-76" />
+
+<item itemtype="Connector" uid="Connector-1289" startpinid="Node-552-2" endpinid="Node-479-1" pointList="-1040,-76,-1040,-100" />
+
+<item itemtype="Connector" uid="Connector-1291" startpinid="Node-552-1" endpinid="Node-553-0" pointList="-1040,-76,-1040,-32,-772,-32" />
+
+<item itemtype="Connector" uid="Connector-1294" startpinid="And Gate-512-in0" endpinid="Node-554-0" pointList="-672,-20,-772,-20,-772,-12" />
+
+<item itemtype="Connector" uid="Connector-1295" startpinid="Node-554-2" endpinid="Node-553-1" pointList="-772,-12,-772,-32" />
+
+<item itemtype="Connector" uid="Connector-1297" startpinid="And Gate-513-in0" endpinid="Node-555-0" pointList="-672,16,-772,16,-772,24" />
+
+<item itemtype="Connector" uid="Connector-1298" startpinid="Node-555-2" endpinid="Node-554-1" pointList="-772,24,-772,-12" />
+
+<item itemtype="Connector" uid="Connector-1300" startpinid="And Gate-514-in0" endpinid="Node-556-0" pointList="-672,56,-772,56,-772,64" />
+
+<item itemtype="Connector" uid="Connector-1301" startpinid="Node-556-2" endpinid="Node-555-1" pointList="-772,64,-772,24" />
+
+<item itemtype="Connector" uid="Connector-1302" startpinid="And Gate-516-in0" endpinid="Node-557-1" pointList="-672,136,-772,136,-772,100" />
+
+<item itemtype="Connector" uid="Connector-1303" startpinid="And Gate-515-in0" endpinid="Node-557-0" pointList="-672,92,-772,92,-772,100" />
+
+<item itemtype="Connector" uid="Connector-1304" startpinid="Node-557-2" endpinid="Node-556-1" pointList="-772,100,-772,64" />
+
+<item itemtype="Connector" uid="Connector-1313" startpinid="Fixed Voltage-374-outnod" endpinid="Node-560-0" pointList="-1052,-488,-1020,-488" />
+
+<item itemtype="Connector" uid="Connector-1314" startpinid="Node-560-2" endpinid="Node-396-0" pointList="-1020,-488,-1008,-488" />
+
+<item itemtype="Connector" uid="Connector-1320" startpinid="And Gate-463-in0" endpinid="Node-562-0" pointList="-824,-124,-904,-124" />
+
+<item itemtype="Connector" uid="Connector-1321" startpinid="Node-562-2" endpinid="Node-476-1" pointList="-904,-124,-904,-528" />
+
+<item itemtype="Connector" uid="Connector-1322" startpinid="And Gate-511-in3" endpinid="Node-563-1" pointList="-672,-32,-944,-32,-944,-60" />
+
+<item itemtype="Connector" uid="Connector-1323" startpinid="And Gate-478-in3" endpinid="Node-563-0" pointList="-820,-52,-944,-52,-944,-60" />
+
+<item itemtype="Connector" uid="Connector-1324" startpinid="Node-563-2" endpinid="Node-489-1" pointList="-944,-60,-944,-108" />
+
+<item itemtype="Connector" uid="Connector-1327" startpinid="ResistorDip-363-resistor6-ePin12" endpinid="Or Gate-367-out" pointList="680,-408,680,-120,-276,-120" />
+
+<item itemtype="Connector" uid="Connector-1333" startpinid="Or Gate-370-out" endpinid="ResistorDip-363-resistor2-ePin4" pointList="-112,-392,680,-392,680,-440" />
+
+<item itemtype="Connector" uid="Connector-1334" startpinid="ResistorDip-363-resistor3-ePin6" endpinid="Or Gate-369-out" pointList="680,-432,680,-284,-192,-284" />
+
+<item itemtype="Connector" uid="Connector-1335" startpinid="Or Gate-366-out" endpinid="ResistorDip-363-resistor4-ePin8" pointList="-88,-180,680,-180,680,-424" />
+
+<item itemtype="Connector" uid="Connector-1342" startpinid="Or Gate-365-out" endpinid="ResistorDip-363-resistor0-ePin0" pointList="-256,-600,680,-600,680,-456" />
+
+<item itemtype="Connector" uid="Connector-1344" startpinid="ResistorDip-363-resistor5-ePin10" endpinid="Or Gate-368-out" pointList="680,-416,680,-72,-160,-72" />
+
+<item itemtype="Connector" uid="Connector-1353" startpinid="ResistorDip-363-resistor1-ePin2" endpinid="Or Gate-371-out" pointList="680,-448,-240,-448,-240,-472" />
+
+<item itemtype="Connector" uid="Connector-1356" startpinid="And Gate-512-in1" endpinid="Node-564-1" pointList="-672,-12,-880,-12,-880,-188" />
+
+<item itemtype="Connector" uid="Connector-1357" startpinid="And Gate-453-in0" endpinid="Node-564-0" pointList="-824,-188,-880,-188" />
+
+<item itemtype="Connector" uid="Connector-1358" startpinid="Node-564-2" endpinid="Node-454-1" pointList="-880,-188,-880,-564" />
+
+<item itemtype="Connector" uid="Connector-1363" startpinid="And Gate-512-in2" endpinid="Node-566-1" pointList="-672,-4,-1008,-4,-1008,-228" />
+
+<item itemtype="Connector" uid="Connector-1364" startpinid="Node-455-2" endpinid="Node-566-0" pointList="-932,-228,-1008,-228" />
+
+<item itemtype="Connector" uid="Connector-1365" startpinid="Node-566-2" endpinid="Node-442-1" pointList="-1008,-228,-1008,-432" />
+
+<item itemtype="Connector" uid="Connector-1366" startpinid="And Gate-512-in3" endpinid="Node-567-1" pointList="-672,4,-892,4,-892,-368" />
+
+<item itemtype="Connector" uid="Connector-1367" startpinid="And Gate-406-in1" endpinid="Node-567-0" pointList="-748,-368,-892,-368" />
+
+<item itemtype="Connector" uid="Connector-1368" startpinid="Node-567-2" endpinid="Node-414-1" pointList="-892,-368,-892,-448" />
+
+<item itemtype="Connector" uid="Connector-1370" startpinid="Node-443-1" endpinid="Node-568-0" pointList="-1028,-328,-1028,-220" />
+
+<item itemtype="Connector" uid="Connector-1371" startpinid="Node-568-2" endpinid="Node-456-0" pointList="-1028,-220,-956,-220" />
+
+<item itemtype="Connector" uid="Connector-1372" startpinid="And Gate-513-in2" endpinid="Node-569-1" pointList="-672,32,-932,32,-932,-60" />
+
+<item itemtype="Connector" uid="Connector-1373" startpinid="Node-482-1" endpinid="Node-569-0" pointList="-932,-116,-932,-60" />
+
+<item itemtype="Connector" uid="Connector-1374" startpinid="Node-569-2" endpinid="And Gate-478-in2" pointList="-932,-60,-820,-60" />
+
+<item itemtype="Connector" uid="Connector-1376" startpinid="Node-562-1" endpinid="Node-570-0" pointList="-904,-124,-904,-40" />
+
+<item itemtype="Connector" uid="Connector-1377" startpinid="Node-570-2" endpinid="And Gate-511-in2" pointList="-904,-40,-672,-40" />
+
+<item itemtype="Connector" uid="Connector-1379" startpinid="And Gate-513-in1" endpinid="Node-571-0" pointList="-672,24,-1028,24" />
+
+<item itemtype="Connector" uid="Connector-1380" startpinid="Node-571-2" endpinid="Node-568-1" pointList="-1028,24,-1028,-220" />
+
+<item itemtype="Connector" uid="Connector-1381" startpinid="And Gate-514-in2" endpinid="Node-572-1" pointList="-672,72,-936,72,-936,-564" />
+
+<item itemtype="Connector" uid="Connector-1382" startpinid="Node-480-2" endpinid="Node-572-0" pointList="-996,-564,-936,-564" />
+
+<item itemtype="Connector" uid="Connector-1383" startpinid="Node-572-2" endpinid="Node-454-0" pointList="-936,-564,-880,-564" />
+
+<item itemtype="Connector" uid="Connector-1387" startpinid="Node-574-1" endpinid="And Gate-514-in3" pointList="-872,-252,-872,80,-672,80" />
+
+<item itemtype="Connector" uid="Connector-1388" startpinid="And Gate-431-in1" endpinid="Node-574-0" pointList="-748,-252,-872,-252" />
+
+<item itemtype="Connector" uid="Connector-1389" startpinid="Node-574-2" endpinid="Node-434-1" pointList="-872,-252,-872,-488" />
+
+<item itemtype="Connector" uid="Connector-1391" startpinid="And Gate-514-in1" endpinid="Node-575-0" pointList="-672,64,-1028,64" />
+
+<item itemtype="Connector" uid="Connector-1392" startpinid="Node-575-2" endpinid="Node-571-1" pointList="-1028,64,-1028,24" />
+
+<item itemtype="Connector" uid="Connector-1394" startpinid="And Gate-511-in1" endpinid="Node-576-0" pointList="-672,-48,-1020,-48" />
+
+<item itemtype="Connector" uid="Connector-1395" startpinid="Node-576-2" endpinid="Node-560-1" pointList="-1020,-48,-1020,-488" />
+
+<item itemtype="Connector" uid="Connector-1375" startpinid="And Gate-513-in3" endpinid="Node-570-1" pointList="-672,40,-904,40,-904,-40" />
+
+<item itemtype="Connector" uid="Connector-1399" startpinid="And Gate-515-in3" endpinid="Node-578-1" pointList="-672,116,-928,116,-928,-528" />
+
+<item itemtype="Connector" uid="Connector-1400" startpinid="Buffer-377-out" endpinid="Node-578-0" pointList="-952,-528,-928,-528" />
+
+<item itemtype="Connector" uid="Connector-1401" startpinid="Node-578-2" endpinid="Node-476-0" pointList="-928,-528,-904,-528" />
+
+<item itemtype="Connector" uid="Connector-1402" startpinid="And Gate-516-in1" endpinid="Node-579-1" pointList="-672,144,-1028,144,-1028,100" />
+
+<item itemtype="Connector" uid="Connector-1403" startpinid="And Gate-515-in1" endpinid="Node-579-0" pointList="-672,100,-1028,100" />
+
+<item itemtype="Connector" uid="Connector-1404" startpinid="Node-579-2" endpinid="Node-575-1" pointList="-1028,100,-1028,64" />
+
+<item itemtype="Connector" uid="Connector-1405" startpinid="And Gate-516-in2" endpinid="Node-580-1" pointList="-672,152,-1020,152,-1020,108" />
+
+<item itemtype="Connector" uid="Connector-1406" startpinid="And Gate-515-in2" endpinid="Node-580-0" pointList="-672,108,-1020,108" />
+
+<item itemtype="Connector" uid="Connector-1407" startpinid="Node-580-2" endpinid="Node-576-1" pointList="-1020,108,-1020,-48" />
+
+<item itemtype="Connector" uid="Connector-1408" startpinid="And Gate-516-in3" endpinid="Node-581-1" pointList="-672,160,-996,160,-996,-68" />
+
+<item itemtype="Connector" uid="Connector-1409" startpinid="And Gate-478-in1" endpinid="Node-581-0" pointList="-820,-68,-996,-68" />
+
+<item itemtype="Connector" uid="Connector-1410" startpinid="Node-581-2" endpinid="Node-480-1" pointList="-996,-68,-996,-564" />
+
+<item itemtype="Connector" uid="Connector-1457" startpinid="Node-595-1" endpinid="Or Gate-368-in6" pointList="-256,-44,-256,-64,-192,-64" />
+
+<item itemtype="Connector" uid="Connector-1460" startpinid="Node-596-1" endpinid="Or Gate-368-in7" pointList="-388,-8,-192,-8,-192,-56" />
+
+<item itemtype="Connector" uid="Connector-1463" startpinid="Node-597-1" endpinid="Or Gate-368-in8" pointList="-420,28,-192,28,-192,-48" />
+
+<item itemtype="Connector" uid="Connector-1472" startpinid="Node-600-1" endpinid="Or Gate-367-in7" pointList="-384,-44,-384,-108,-308,-108" />
+
+<item itemtype="Connector" uid="Connector-1475" startpinid="Node-601-1" endpinid="Or Gate-367-in8" pointList="-424,-8,-424,-100,-308,-100" />
+
+<item itemtype="Connector" uid="Connector-1476" startpinid="And Gate-512-out" endpinid="Node-601-0" pointList="-640,-8,-424,-8" />
+
+<item itemtype="Connector" uid="Connector-1478" startpinid="Node-602-1" endpinid="Or Gate-367-in9" pointList="-452,68,-452,-92,-308,-92" />
+
+<item itemtype="Connector" uid="Connector-1481" startpinid="Node-603-1" endpinid="Or Gate-367-in10" pointList="-464,104,-464,-84,-308,-84" />
+
+<item itemtype="Connector" uid="Connector-1484" startpinid="Node-604-1" endpinid="Or Gate-367-in11" pointList="-488,148,-488,-76,-308,-76" />
+
+<item itemtype="Connector" uid="Connector-1488" startpinid="Node-600-2" endpinid="Node-595-0" pointList="-384,-44,-256,-44" />
+
+<item itemtype="Connector" uid="Connector-1493" startpinid="Node-605-2" endpinid="Node-600-0" pointList="-548,-44,-384,-44" />
+
+<item itemtype="Connector" uid="Connector-1497" startpinid="Node-607-1" endpinid="Or Gate-365-in10" pointList="-364,104,-364,-564,-288,-564" />
+
+<item itemtype="Connector" uid="Connector-1498" startpinid="Node-603-2" endpinid="Node-607-0" pointList="-464,104,-364,104" />
+
+<item itemtype="Connector" uid="Connector-1500" startpinid="Node-608-1" endpinid="Or Gate-365-in11" pointList="-316,148,-316,-556,-288,-556" />
+
+<item itemtype="Connector" uid="Connector-1501" startpinid="Node-604-2" endpinid="Node-608-0" pointList="-488,148,-316,148" />
+
+<item itemtype="Connector" uid="Connector-1513" startpinid="Node-595-2" endpinid="Or Gate-371-in8" pointList="-256,-44,-272,-44,-272,-444" />
+
+<item itemtype="Connector" uid="Connector-1502" startpinid="Node-608-2" endpinid="Or Gate-368-in10" pointList="-316,148,-192,148,-192,-32" />
+
+<item itemtype="Connector" uid="Connector-1518" startpinid="Node-612-1" endpinid="Or Gate-370-in9" pointList="-340,-44,-100,-44,-100,-364,-144,-364" />
+
+<item itemtype="Connector" uid="Connector-1519" startpinid="Node-605-1" endpinid="Node-612-0" pointList="-548,-44,-340,-44" />
+
+<item itemtype="Connector" uid="Connector-1520" startpinid="Node-612-2" endpinid="Or Gate-365-in8" pointList="-340,-44,-340,-580,-288,-580" />
+
+<item itemtype="Connector" uid="Connector-1521" startpinid="Node-613-1" endpinid="Or Gate-370-in10" pointList="-404,-8,-404,-356,-144,-356" />
+
+<item itemtype="Connector" uid="Connector-1522" startpinid="Node-601-2" endpinid="Node-613-0" pointList="-424,-8,-404,-8" />
+
+<item itemtype="Connector" uid="Connector-1523" startpinid="Node-613-2" endpinid="Node-596-0" pointList="-404,-8,-388,-8" />
+
+<item itemtype="Connector" uid="Connector-1524" startpinid="Node-614-1" endpinid="Or Gate-370-in11" pointList="-396,68,-396,-348,-144,-348" />
+
+<item itemtype="Connector" uid="Connector-1525" startpinid="Node-602-2" endpinid="Node-614-0" pointList="-452,68,-396,68" />
+
+<item itemtype="Connector" uid="Connector-1443" startpinid="Node-590-2" endpinid="Or Gate-369-in7" pointList="48,-216,-224,-216,-224,-272" />
+
+<item itemtype="Connector" uid="Connector-1512" startpinid="Node-596-2" endpinid="Node-590-0" pointList="-388,-8,48,-8,48,-216" />
+
+<item itemtype="Connector" uid="Connector-1538" startpinid="Or Gate-369-in9" endpinid="Node-617-1" pointList="-224,-256,-508,-256,-508,28" />
+
+<item itemtype="Connector" uid="Connector-1539" startpinid="And Gate-513-out" endpinid="Node-617-0" pointList="-640,28,-508,28" />
+
+<item itemtype="Connector" uid="Connector-1540" startpinid="Node-617-2" endpinid="Node-597-0" pointList="-508,28,-420,28" />
+
+<item itemtype="Connector" uid="Connector-1541" startpinid="Or Gate-369-in10" endpinid="Node-618-1" pointList="-224,-248,-540,-248,-540,68" />
+
+<item itemtype="Connector" uid="Connector-1542" startpinid="And Gate-514-out" endpinid="Node-618-0" pointList="-640,68,-540,68" />
+
+<item itemtype="Connector" uid="Connector-1543" startpinid="Node-618-2" endpinid="Node-602-0" pointList="-540,68,-452,68" />
+
+<item itemtype="Connector" uid="Connector-1544" startpinid="Or Gate-369-in11" endpinid="Node-619-1" pointList="-224,-240,-524,-240,-524,104" />
+
+<item itemtype="Connector" uid="Connector-1545" startpinid="And Gate-515-out" endpinid="Node-619-0" pointList="-640,104,-524,104" />
+
+<item itemtype="Connector" uid="Connector-1546" startpinid="Node-619-2" endpinid="Node-603-0" pointList="-524,104,-464,104" />
+
+<item itemtype="Connector" uid="Connector-1441" startpinid="Node-590-1" endpinid="Or Gate-366-in4" pointList="48,-216,-120,-216,-120,-184" />
+
+<item itemtype="Connector" uid="Connector-1292" startpinid="Node-553-2" endpinid="And Gate-511-in0" pointList="-772,-32,-772,-56,-672,-56" />
+
+<item itemtype="Connector" uid="Connector-1466" startpinid="Node-598-1" endpinid="Or Gate-368-in9" pointList="-160,104,-160,-40,-192,-40" />
+
+<item itemtype="Connector" uid="Connector-1494" startpinid="Node-606-1" endpinid="Or Gate-365-in9" pointList="-212,28,-16,28,-16,-572,-288,-572" />
+
+<item itemtype="Connector" uid="Connector-1495" startpinid="Node-597-2" endpinid="Node-606-0" pointList="-420,28,-212,28" />
+
+<item itemtype="Connector" uid="Connector-1499" startpinid="Node-607-2" endpinid="Node-598-0" pointList="-364,104,-160,104" />
+
+<item itemtype="Connector" uid="Connector-1508" startpinid="Node-610-1" endpinid="Or Gate-371-in9" pointList="-336,68,-272,68,-272,-436" />
+
+<item itemtype="Connector" uid="Connector-1526" startpinid="Node-614-2" endpinid="Node-610-0" pointList="-396,68,-336,68" />
+
+<item itemtype="Connector" uid="Connector-1527" startpinid="Node-610-2" endpinid="Or Gate-366-in6" pointList="-336,68,-120,68,-120,-168" />
+
+<item itemtype="Connector" uid="Connector-1528" startpinid="Node-598-2" endpinid="Or Gate-366-in7" pointList="-160,104,-160,-160,-120,-160" />
+
+<item itemtype="Connector" uid="Connector-1529" startpinid="Node-606-2" endpinid="Or Gate-366-in5" pointList="-212,28,-212,-176,-120,-176" />
+
+<item itemtype="Connector" uid="Connector-1566" startpinid="Or Gate-366-in8" endpinid="Node-623-1" pointList="-120,-152,-568,-152,-568,-44" />
+
+<item itemtype="Connector" uid="Connector-1567" startpinid="And Gate-511-out" endpinid="Node-623-0" pointList="-640,-44,-568,-44" />
+
+<item itemtype="Connector" uid="Connector-1568" startpinid="Node-623-2" endpinid="Node-605-0" pointList="-568,-44,-548,-44" />
+
+<item itemtype="Connector" uid="Connector-1569" startpinid="Node-624-1" endpinid="Or Gate-366-in9" pointList="-532,148,124,148,124,-144,-120,-144" />
+
+<item itemtype="Connector" uid="Connector-1570" startpinid="And Gate-516-out" endpinid="Node-624-0" pointList="-640,148,-532,148" />
+
+<item itemtype="Connector" uid="Connector-1571" startpinid="Node-624-2" endpinid="Node-604-0" pointList="-532,148,-488,148" />
+
+<item itemtype="Connector" uid="Connector-923" startpinid="Or Gate-368-in1" endpinid="Node-428-0" pointList="-192,-104,-456,-104,-456,-220" />
+
+</circuit>
